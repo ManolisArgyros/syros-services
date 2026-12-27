@@ -1,74 +1,343 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url><loc>https://syrosrent.gr/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/"/><xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/"/><xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/"/></url><url><loc>https://syrosrent.gr/en/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/"/><xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/"/><xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/"/></url><url><loc>https://syrosrent.gr/fr/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/"/><xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/"/><xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/"/></url><url><loc>https://syrosrent.gr/metakinisi-sti-syro.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/metakinisi-sti-syro.html"/><xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/getting-around-syros.html"/><xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/se-deplacer-a-syros.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/metakinisi-sti-syro.html"/></url><url><loc>https://syrosrent.gr/en/getting-around-syros.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/metakinisi-sti-syro.html"/><xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/getting-around-syros.html"/><xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/se-deplacer-a-syros.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/metakinisi-sti-syro.html"/></url><url><loc>https://syrosrent.gr/fr/se-deplacer-a-syros.html</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/metakinisi-sti-syro.html"/><xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/getting-around-syros.html"/><xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/se-deplacer-a-syros.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/metakinisi-sti-syro.html"/></url><url>
-    <loc>https://syrosrent.gr/syros-guide.html</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://syrosrent.gr/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/" />
   </url>
   <url>
-    <loc>https://syrosrent.gr/syros-guide.html?topic=beaches&amp;lang=el</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://syrosrent.gr/en/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/" />
   </url>
   <url>
-    <loc>https://syrosrent.gr/syros-guide.html?topic=food&amp;lang=el</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://syrosrent.gr/fr/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/" />
   </url>
   <url>
-    <loc>https://syrosrent.gr/syros-guide.html?topic=sea-activities&amp;lang=el</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://syrosrent.gr/metakinisi-sti-syro.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/metakinisi-sti-syro.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/getting-around-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/se-deplacer-a-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/metakinisi-sti-syro.html" />
   </url>
   <url>
-    <loc>https://syrosrent.gr/syros-guide.html?topic=kids&amp;lang=el</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://syrosrent.gr/en/getting-around-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/metakinisi-sti-syro.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/getting-around-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/se-deplacer-a-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/metakinisi-sti-syro.html" />
   </url>
   <url>
-    <loc>https://syrosrent.gr/syros-guide.html?topic=nightlife&amp;lang=el</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://syrosrent.gr/fr/se-deplacer-a-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/metakinisi-sti-syro.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/getting-around-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/se-deplacer-a-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/metakinisi-sti-syro.html" />
   </url>
   <url>
-    <loc>https://syrosrent.gr/syros-guide.html?topic=art-culture&amp;lang=el</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://syrosrent.gr/guide/paralies-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/paralies-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/beaches-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/plages-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/paralies-syros.html" />
   </url>
   <url>
-    <loc>https://syrosrent.gr/syros-guide.html?topic=ermoupolis&amp;lang=el</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://syrosrent.gr/en/guide/beaches-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/paralies-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/beaches-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/plages-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/paralies-syros.html" />
   </url>
   <url>
-    <loc>https://syrosrent.gr/syros-guide.html?topic=museums&amp;lang=el</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://syrosrent.gr/fr/guide/plages-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/paralies-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/beaches-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/plages-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/paralies-syros.html" />
   </url>
   <url>
-    <loc>https://syrosrent.gr/syros-guide.html?topic=villages&amp;lang=el</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://syrosrent.gr/guide/fagito-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/fagito-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/food-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/gastronomie-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/fagito-syros.html" />
   </url>
   <url>
-    <loc>https://syrosrent.gr/syros-guide.html?topic=walks&amp;lang=el</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://syrosrent.gr/en/guide/food-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/fagito-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/food-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/gastronomie-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/fagito-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/fr/guide/gastronomie-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/fagito-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/food-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/gastronomie-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/fagito-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/guide/thalassies-drastiriotites-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/thalassies-drastiriotites-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/sea-activities-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/activites-nautiques-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/thalassies-drastiriotites-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/en/guide/sea-activities-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/thalassies-drastiriotites-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/sea-activities-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/activites-nautiques-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/thalassies-drastiriotites-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/fr/guide/activites-nautiques-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/thalassies-drastiriotites-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/sea-activities-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/activites-nautiques-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/thalassies-drastiriotites-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/guide/syros-me-paidia.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/syros-me-paidia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/syros-with-children.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/syros-en-famille.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/syros-me-paidia.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/en/guide/syros-with-children.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/syros-me-paidia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/syros-with-children.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/syros-en-famille.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/syros-me-paidia.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/fr/guide/syros-en-famille.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/syros-me-paidia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/syros-with-children.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/syros-en-famille.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/syros-me-paidia.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/guide/vrady-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/vrady-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/nightlife-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/soirees-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/vrady-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/en/guide/nightlife-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/vrady-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/nightlife-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/soirees-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/vrady-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/fr/guide/soirees-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/vrady-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/nightlife-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/soirees-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/vrady-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/guide/texni-politismos-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/texni-politismos-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/art-culture-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/art-culture-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/texni-politismos-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/en/guide/art-culture-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/texni-politismos-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/art-culture-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/art-culture-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/texni-politismos-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/fr/guide/art-culture-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/texni-politismos-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/art-culture-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/art-culture-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/texni-politismos-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/guide/ermoupoli-axiotheata.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/ermoupoli-axiotheata.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/ermoupolis-sights.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/ermoupolis-sites-a-voir.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/ermoupoli-axiotheata.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/en/guide/ermoupolis-sights.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/ermoupoli-axiotheata.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/ermoupolis-sights.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/ermoupolis-sites-a-voir.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/ermoupoli-axiotheata.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/fr/guide/ermoupolis-sites-a-voir.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/ermoupoli-axiotheata.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/ermoupolis-sights.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/ermoupolis-sites-a-voir.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/ermoupoli-axiotheata.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/guide/mouseia-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/mouseia-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/museums-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/musees-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/mouseia-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/en/guide/museums-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/mouseia-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/museums-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/musees-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/mouseia-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/fr/guide/musees-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/mouseia-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/museums-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/musees-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/mouseia-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/guide/ano-syros-xoria.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/ano-syros-xoria.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/ano-syros-villages.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/ano-syros-villages.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/ano-syros-xoria.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/en/guide/ano-syros-villages.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/ano-syros-xoria.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/ano-syros-villages.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/ano-syros-villages.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/ano-syros-xoria.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/fr/guide/ano-syros-villages.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/ano-syros-xoria.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/ano-syros-villages.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/ano-syros-villages.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/ano-syros-xoria.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/guide/pezoporia-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/pezoporia-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/walking-hiking-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/randonnees-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/pezoporia-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/en/guide/walking-hiking-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/pezoporia-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/walking-hiking-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/randonnees-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/pezoporia-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/fr/guide/randonnees-syros.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/guide/pezoporia-syros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/guide/walking-hiking-syros.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/guide/randonnees-syros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/guide/pezoporia-syros.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/cookies.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/cookies.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/cookies.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/cookies.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/cookies.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/en/cookies.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/cookies.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/cookies.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/cookies.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/cookies.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/fr/cookies.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/cookies.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/cookies.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/cookies.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/cookies.html" />
   </url>
   <url>
     <loc>https://syrosrent.gr/image-credits.html</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/image-credits.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/image-credits.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/image-credits.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/image-credits.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/en/image-credits.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/image-credits.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/image-credits.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/image-credits.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/image-credits.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/fr/image-credits.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://syrosrent.gr/image-credits.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrosrent.gr/en/image-credits.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://syrosrent.gr/fr/image-credits.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrosrent.gr/image-credits.html" />
+  </url>
+  <url>
+    <loc>https://syrosrent.gr/syros-guide.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>
