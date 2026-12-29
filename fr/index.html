@@ -243,6 +243,17 @@
   .stop h3{font-size:1rem;margin-bottom:4px;}
   .stop p{font-size:.88rem;color:#5A655F;margin:0;}
 
+
+  /* Make business graphics and names keyboard- and pointer-accessible. */
+  a.stop-link,.biz-name-link{text-decoration:none;}
+  a.stop-link{display:block;border-radius:var(--radius);}
+  a.stop-link:hover h3,.biz-name-link:hover{text-decoration:underline;text-underline-offset:.18em;}
+  a.stop-link:hover .stop-badge,.biz-icon-link:hover{box-shadow:0 0 0 3px var(--ochre);}
+  a.stop-link:focus-visible,.biz-icon-link:focus-visible,.biz-name-link:focus-visible{
+    outline:3px solid var(--aegean);
+    outline-offset:5px;
+  }
+
   /* ---- business cards ---- */
   .businesses{padding:40px 0 80px;}
 
@@ -759,27 +770,27 @@
           <h3>Arrivée</h3>
           <p>Port ou aéroport de Syros</p>
         </div>
-        <div class="stop">
-          <div class="stop-badge">
+        <a class="stop stop-link" href="https://syrarent.gr/fr/" target="_blank" rel="noopener">
+          <div class="stop-badge" aria-hidden="true">
             <svg viewbox="0 0 24 24" fill="none"><circle cx="6" cy="18" r="3" stroke-width="1.6"></circle><circle cx="18" cy="18" r="3" stroke-width="1.6"></circle><path d="M6 18l4-9h4l3 5h3M10 9L8 6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
           </div>
           <h3>Syra Rent</h3>
           <p>Location de scooters 125 cm³</p>
-        </div>
-        <div class="stop">
-          <div class="stop-badge">
+        </a>
+        <a class="stop stop-link" href="https://smilingcars.gr/fr/" target="_blank" rel="noopener">
+          <div class="stop-badge" aria-hidden="true">
             <svg viewbox="0 0 24 24" fill="none"><rect x="2" y="9" width="20" height="8" rx="2" stroke-width="1.6"></rect><circle cx="7" cy="19" r="1.8" stroke-width="1.6"></circle><circle cx="17" cy="19" r="1.8" stroke-width="1.6"></circle><path d="M4 9l2-4.5h12L20 9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
           </div>
           <h3>Smiling Cars</h3>
           <p>Location de voiture</p>
-        </div>
-        <div class="stop">
-          <div class="stop-badge">
+        </a>
+        <a class="stop stop-link" href="https://www.syrosmanagement.gr/en/" target="_blank" rel="noopener">
+          <div class="stop-badge" aria-hidden="true">
             <svg viewbox="0 0 24 24" fill="none"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
           </div>
           <h3>Immobilier</h3>
           <p>Syros Management</p>
-        </div>
+        </a>
       </div>
     </div>
   </section>
@@ -788,13 +799,13 @@
   <section class="businesses wrap" id="businesses">
 
     <article class="biz-card biz-1" itemscope itemtype="https://schema.org/LocalBusiness">
-      <div class="biz-icon" aria-hidden="true">
-        <svg viewbox="0 0 24 24" fill="none"><circle cx="6" cy="18" r="3" stroke="#12384B" stroke-width="1.4"></circle><circle cx="18" cy="18" r="3" stroke="#12384B" stroke-width="1.4"></circle><path d="M6 18l4-9h4l3 5h3M10 9L8 6" stroke="#12384B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-      </div>
+      <a class="biz-icon biz-icon-link" href="https://syrarent.gr/fr/" target="_blank" rel="noopener" aria-label="Syra Rent">
+        <svg aria-hidden="true" focusable="false" viewbox="0 0 24 24" fill="none"><circle cx="6" cy="18" r="3" stroke="#12384B" stroke-width="1.4"></circle><circle cx="18" cy="18" r="3" stroke="#12384B" stroke-width="1.4"></circle><path d="M6 18l4-9h4l3 5h3M10 9L8 6" stroke="#12384B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </a>
       <div>
         <p class="biz-eyebrow">01 · Location de scooters</p>
 
-        <h3 itemprop="name">Syra Rent</h3>
+        <h3 itemprop="name"><a class="biz-name-link" href="https://syrarent.gr/fr/" target="_blank" rel="noopener">Syra Rent</a></h3>
 
         <p class="desc" itemprop="description">Syra Rent loue des scooters 125 cm³ à Ermoupolis, Syros. Deux casques, tarifs clairs et retrait gratuit au port. Pour réserver, écrivez-nous sur WhatsApp.</p>
 
@@ -818,13 +829,13 @@
     </article>
 
     <article class="biz-card biz-2" itemscope itemtype="https://schema.org/AutoRental">
-      <div class="biz-icon" aria-hidden="true">
-        <svg viewbox="0 0 24 24" fill="none"><rect x="2" y="9" width="20" height="8" rx="2" stroke="#12384B" stroke-width="1.4"></rect><circle cx="7" cy="19" r="1.8" stroke="#12384B" stroke-width="1.4"></circle><circle cx="17" cy="19" r="1.8" stroke="#12384B" stroke-width="1.4"></circle><path d="M4 9l2-4.5h12L20 9" stroke="#12384B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-      </div>
+      <a class="biz-icon biz-icon-link" href="https://smilingcars.gr/fr/" target="_blank" rel="noopener" aria-label="Smiling Cars">
+        <svg aria-hidden="true" focusable="false" viewbox="0 0 24 24" fill="none"><rect x="2" y="9" width="20" height="8" rx="2" stroke="#12384B" stroke-width="1.4"></rect><circle cx="7" cy="19" r="1.8" stroke="#12384B" stroke-width="1.4"></circle><circle cx="17" cy="19" r="1.8" stroke="#12384B" stroke-width="1.4"></circle><path d="M4 9l2-4.5h12L20 9" stroke="#12384B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </a>
       <div>
         <p class="biz-eyebrow">02 · Location de Voiture</p>
 
-        <h3 itemprop="name">Smiling Cars</h3>
+        <h3 itemprop="name"><a class="biz-name-link" href="https://smilingcars.gr/fr/" target="_blank" rel="noopener">Smiling Cars</a></h3>
 
         <p class="desc">La location de voiture avec le sourire. Smiling Cars vous accueille au port ou à l'aéroport de Syros avec une flotte de voitures économiques, familiales et automatiques, prêtes à explorer les plages et les villages de l'île.</p>
 
@@ -848,13 +859,13 @@
     </article>
 
     <article class="biz-card biz-3" itemscope itemtype="https://schema.org/LocalBusiness">
-      <div class="biz-icon" aria-hidden="true">
-        <svg viewbox="0 0 24 24" fill="none"><path d="M3 11l9-7 9 7" stroke="#12384B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M5 10v10h14V10" stroke="#12384B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M10 20v-6h4v6" stroke="#12384B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-      </div>
+      <a class="biz-icon biz-icon-link" href="https://www.syrosmanagement.gr/en/" target="_blank" rel="noopener" aria-label="Syros Management">
+        <svg aria-hidden="true" focusable="false" viewbox="0 0 24 24" fill="none"><path d="M3 11l9-7 9 7" stroke="#12384B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M5 10v10h14V10" stroke="#12384B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M10 20v-6h4v6" stroke="#12384B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </a>
       <div>
         <p class="biz-eyebrow">03 · Gestion &amp; Location de Biens</p>
 
-        <h3 itemprop="name">Syros Management</h3>
+        <h3 itemprop="name"><a class="biz-name-link" href="https://www.syrosmanagement.gr/en/" target="_blank" rel="noopener">Syros Management</a></h3>
 
         <p class="desc">Votre bien, entre de bonnes mains. Syros Management, avec son antenne à Ermoupolis, prend en charge la gestion ou la location de votre logement à Syros : réservations, voyageurs, ménage et entretien. Vous recevez un business plan gratuit avec vos revenus nets, ou une offre de loyer écrite, sous 7 jours.</p>
 
